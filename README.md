@@ -3,7 +3,7 @@
 ## Project Overview  
 I imagined being hired by a **small investment company** in the U.S. that manages an **equity fund of 150 companies** across multiple industries. The company wanted to **rebalance their fund holdings** and needed me to provide an analysis of how the companies performed in the **most recent quarter**.  
 
-The dataset used for this project was provided as **“Data Set”**.  
+The dataset used for this project was provided as **“Data Set”**.
 
 ---
 
